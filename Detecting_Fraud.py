@@ -126,67 +126,67 @@ dashboard = dash.Dash(__name__)
 dashboard.layout = html.Div(
     children=[
         html.H1("My Dashboard", style={'textAlign': 'center'}),
-        # ID cols
-        #html.Div(
-            #children=[
-                #dcc.Graph(id=f'graph-{id_col}', figure=fig)
-                #for id_col, fig in zip(id_cols, id_data_figs)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-
-        # DeviceType
-        #html.Div(
-            #children= [dcc.Graph(id = 'DeviceType Graph', figure = device_type_fig)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-
-        # ProductCD
-        #html.Div(
-            #children= [dcc.Graph(id = 'ProductCD Graph', figure = cd_fig)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-        
-        #R_/P_emaildomain
-        #html.Div(
-            #children= [dcc.Graph(id = 'R_emaildomain Graph', figure = r_email_fig)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-        #html.Div(
-            #children= [dcc.Graph(id = 'P_emaildomain Graph', figure = p_email_fig)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-
-        #Card 1-6
-        #html.Div(
-            #children=[
-                #dcc.Graph(id=f'{card_col} Graph', figure=fig)
-                #for card_col, fig in zip(card_cols, card_figs)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-
-        # Addr1/2
-        #html.Div(
-            #children=[
-                #dcc.Graph(id=f'{addr_col} Graph', figure=fig)
-                #for addr_col, fig in zip(addr_cols, addr_figs)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-
-        # M1-9
-        #html.Div(
-            #children=[
-                #dcc.Graph(id=f'{m_col} Graph', figure=fig)
-                #for m_col, fig in zip(m_cols, m_figs)],
-            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
-        #),
-
-        #numeric data
+        #ID cols
         html.Div(
             children=[
-                dcc.Graph(id=f'{col} Graph', figure=fig)
-                for col, fig in zip(num_cols, num_figs)],
+                dcc.Graph(id=f'graph-{id_col}', figure=fig)
+                for id_col, fig in zip(id_cols, id_data_figs)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+
+        #DeviceType
+        html.Div(
+            children= [dcc.Graph(id = 'DeviceType Graph', figure = device_type_fig)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+
+        #ProductCD
+        html.Div(
+            children= [dcc.Graph(id = 'ProductCD Graph', figure = cd_fig)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+        
+        #R_/P_emaildomain
+        html.Div(
+            children= [dcc.Graph(id = 'R_emaildomain Graph', figure = r_email_fig)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+        html.Div(
+            children= [dcc.Graph(id = 'P_emaildomain Graph', figure = p_email_fig)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+
+        #Card 1-6
+        html.Div(
+            children=[
+                dcc.Graph(id=f'{card_col} Graph', figure=fig)
+                for card_col, fig in zip(card_cols, card_figs)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+
+        #Addr1/2
+        html.Div(
+            children=[
+                dcc.Graph(id=f'{addr_col} Graph', figure=fig)
+                for addr_col, fig in zip(addr_cols, addr_figs)],
+            style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        ),
+
+        # M1-9
+        html.Div(
+            children=[
+                dcc.Graph(id=f'{m_col} Graph', figure=fig)
+                for m_col, fig in zip(m_cols, m_figs)],
             style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
         )
+
+        #numeric data
+        #html.Div(
+            #children=[
+               # dcc.Graph(id=f'{col} Graph', figure=fig)
+                #for col, fig in zip(num_cols, num_figs)],
+            #style={'display': 'grid', 'gridTemplateColumns': 'repeat(2, 1fr)', 'gap': '20px'}
+        #)
     ],
     style={'padding': '30px'}
 )
